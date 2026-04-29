@@ -1,0 +1,68 @@
+[
+  {
+    "id": "1",
+    "name": "Mount Fuji",
+    "location": "Honshu, Japan",
+    "price": 400,
+    "rating": 4.9,
+    "image": "https://images.unsplash.com/photo-1490806843957-31f4c9a91c65?w=800",
+    "description": "Experience the majestic beauty of Japan's iconic Mount Fuji. This sacred mountain offers breathtaking views, cultural significance, and unforgettable hiking experiences.",
+    "duration": "5 Days",
+    "category": "Mountain"
+  },
+  {
+    "id": "2",
+    "name": "Northern Mountain",
+    "location": "Montana, USA",
+    "price": 350,
+    "rating": 4.5,
+    "image": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=800",
+    "description": "Discover the pristine wilderness of Montana's northern mountains. Perfect for adventure seekers and nature lovers.",
+    "duration": "4 Days",
+    "category": "Mountain"
+  },
+  {
+    "id": "3",
+    "name": "Greenough, Montana",
+    "location": "Montana, USA",
+    "price": 320,
+    "rating": 4.5,
+    "image": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=800",
+    "description": "Explore the scenic beauty of Greenough with its rolling hills and peaceful landscapes.",
+    "duration": "3 Days",
+    "category": "Nature"
+  },
+  {
+    "id": "4",
+    "name": "Santorini",
+    "location": "Greece",
+    "price": 650,
+    "rating": 4.8,
+    "image": "https://images.unsplash.com/photo-1613395877344-13d4a8e0d49e?w=800",
+    "description": "Experience the stunning white-washed buildings and blue domes of Santorini overlooking the Aegean Sea.",
+    "duration": "6 Days",
+    "category": "Beach"
+  },
+  {
+    "id": "5",
+    "name": "Bali Paradise",
+    "location": "Indonesia",
+    "price": 450,
+    "rating": 4.7,
+    "image": "https://images.unsplash.com/photo-1537996194471-e657df975ab4?w=800",
+    "description": "Immerse yourself in Bali's tropical paradise with beautiful beaches, temples, and vibrant culture.",
+    "duration": "7 Days",
+    "category": "Beach"
+  },
+  {
+    "id": "6",
+    "name": "Swiss Alps",
+    "location": "Switzerland",
+    "price": 800,
+    "rating": 4.9,
+    "image": "https://images.unsplash.com/photo-1531366936337-7c912a4589a7?w=800",
+    "description": "Discover the breathtaking Swiss Alps with world-class skiing, hiking, and stunning mountain vistas.",
+    "duration": "5 Days",
+    "category": "Mountain"
+  }
+]
